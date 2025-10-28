@@ -1,0 +1,19 @@
+What is the main research question or objective discussed in the document?
+
+What methods or experiments are described and how are they implemented?
+
+What are the key findings or results presented in this paper?
+
+Which datasets or sources of data are mentioned and how are they used?
+
+Who are the authors and what affiliations do they have?
+
+What limitations or challenges are identified in the study?
+
+What future work or open questions does the paper propose?
+
+How does this work compare to previous research in the same field?
+
+What applications or real-world implications are discussed?
+
+What keywords, terms, or concepts are central to the paper’s discussion?
